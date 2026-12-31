@@ -59,7 +59,7 @@ def applique(fichiers, table):
             if n not in tr: return m[0]
             vus.add(n)
             fins = [l for l in m[3].rstrip('\n').split('\n') if l.strip() and not re.match(r'\t(text|line|cont|para|next|page|text_ram|text_decimal|text_start)\b', l) and not l.strip().startswith(';')]
-            if len(fins) > 1 and fins[0].strip() == 'text_pause' and fins[1].strip() in ('prompt', 'done'): fins = fins[1:]
+            if len(fins) > 1 and fins[0].strip() in ('text_pause', 'text_low') and fins[1].strip() in ('prompt', 'done'): fins = fins[1:]
             return m[1] + m[2] + '\n'.join(asm(tr[n], fins)) + '\n\n'
         s = re.sub(r'^(\w+)(::?[^\n]*\n)((?:\t[^\n]*\n|;[^\n]*\n|\n(?=\t))+)\n?', f, s, flags=re.M)
         ecrit(p, s)

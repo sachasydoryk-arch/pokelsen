@@ -8,8 +8,8 @@ Un petit romhack de *Pokémon Cristal* où l'on ne capture plus des créatures m
 
 Le dépôt ne contient aucune ROM. Il faut la tienne : *Pokémon Crystal (US, 1.0)*, SHA-1 `f4cd194bdee0d04ca4eac29e09b8e4e9d818c133`.
 
-1. Applique `sortie/pokelsen-v1.0.bps` à cette ROM avec un outil BPS (Floating IPS, ou un « patcheur » BPS en ligne), ou bien :
-   `python3 outils/correctif.py appliquer crystal.gbc sortie/pokelsen-v1.0.bps pokelsen.gbc`
+1. Applique `sortie/pokelsen-v1.0.1.bps` à cette ROM avec un outil BPS (Floating IPS, ou un « patcheur » BPS en ligne), ou bien :
+   `python3 outils/correctif.py appliquer crystal.gbc sortie/pokelsen-v1.0.1.bps pokelsen.gbc`
 2. Ouvre `pokelsen.gbc` dans un émulateur Game Boy Color (mGBA, SameBoy, BGB…).
 
 ## Le jeu

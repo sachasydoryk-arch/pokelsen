@@ -53,6 +53,9 @@ def main():
     # make n'enchaîne deux règles implicites que si le fichier intermédiaire est cité quelque part : on cite les palettes.
     m = open(B + '/Makefile').read()
     if 'pokelsen_palettes' not in m: open(B + '/Makefile', 'a').write('\npokelsen_palettes: $(patsubst %.png,%.gbcpal,$(wildcard gfx/trainers/*.png gfx/pokemon/*/front.png gfx/pokemon/*/back.png))\n')
+    import verifie_textes
+    pb = verifie_textes.tout()
+    if pb: print('TEXTES MAL TERMINÉS (plantage assuré) :', *pb, sep='\n'); sys.exit(1)
     r = subprocess.run(['make', '-j4'], cwd=B, capture_output=True, text=True)
     if r.returncode:
         print((r.stdout + r.stderr)[-6000:]); sys.exit(1)
