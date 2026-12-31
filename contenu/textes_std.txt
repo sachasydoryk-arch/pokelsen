@@ -1,0 +1,14 @@
+NurseMornText=Bonjour ! C'est la|BU.
+NurseDayText=Bonjour ! C'est la|BU.
+NurseNiteText=Bonsoir ! La BU|ferme tard.
+NurseAskHealText=Je peux relier tes|CONCEPTS abîmés.||On s'en occupe ?
+NurseTakePokemonText=Très bien. Un|instant.
+NurseReturnPokemonText=Voilà ! Reliés à|neuf, tranche|comprise.
+NurseGoodbyeText=Pense à rendre tes|livres !
+DifficultBookshelfText=Des traités en|douze volumes. Le||treizième est|annoncé depuis|1931.
+PictureBookshelfText=Un beau livre sur|les palais de|justice.
+MagazineBookshelfText=Des revues. Aucun|article n'a moins||de quarante notes|de bas de page.
+WindowText=Voilà ton reflet.|L'air fatigué,||mais titulaire de|tes droits.
+TrashCanText=Un tapuscrit|refusé…
+PokecenterSignText=BIBLIOTHÈQUE|Relit et relie
+MartSignText=LIBRAIRIE|Codes, neufs et|dépassés
